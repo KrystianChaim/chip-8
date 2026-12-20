@@ -39,8 +39,10 @@ Wszystkie testy automatyczne zostały napisane w frameworku **JUnit 5 (Jupiter 5
 2. Kliknij prawym przyciskiem folder `test` w drzewie projektu i wybierz **Run 'All Tests'**.
 
 ### Testy jednostkowe (14 testów)
-Lokalizacja: [test/com/chip8/unit/Chip8UnitTests.java](test/com/chip8/unit/Chip8UnitTests.java)
-
+Lokalizacja:
+```bash
+com/chip8/unit/Chip8UnitTests.java
+```
 Weryfikują pojedyncze klasy rdzenia (`Memory`, `Display`, `Keypad`, `CpuState`, `SamplePrograms`) w pełnej izolacji.
 
 | Metoda testowa | Komponent | Co weryfikuje |
@@ -61,8 +63,9 @@ Weryfikują pojedyncze klasy rdzenia (`Memory`, `Display`, `Keypad`, `CpuState`,
 | `sampleProgramsShouldContainSixValidRomsWithinMemoryLimit` | `SamplePrograms` | Obecność 6 niepustych, wbudowanych programów ROM mieszczących się w limicie pamięci. |
 
 ### Testy integracyjne (14 testów)
-Lokalizacja: [test/com/chip8/integration/Chip8IntegrationTests.java](test/com/chip8/integration/Chip8IntegrationTests.java)
-
+```bash
+test/com/chip8/integration/Chip8IntegrationTests.java
+```
 Weryfikują współpracę modułów `Cpu`, `Memory`, `Display`, `Keypad`, `CpuState`, `Chip8Observer` oraz `SamplePrograms` podczas wykonywania sekwencji rozkazów i pełnych programów.
 
 | Metoda testowa | Współpracujące moduły | Co weryfikuje |
