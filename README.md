@@ -41,7 +41,7 @@ Wszystkie testy automatyczne zostały napisane w frameworku **JUnit 5 (Jupiter 5
 ### Testy jednostkowe (14 testów)
 Lokalizacja:
 ```bash
-com/chip8/unit/Chip8UnitTests.java
+test/com/chip8/unit/Chip8UnitTests.java
 ```
 Weryfikują pojedyncze klasy rdzenia (`Memory`, `Display`, `Keypad`, `CpuState`, `SamplePrograms`) w pełnej izolacji.
 
